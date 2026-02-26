@@ -1,0 +1,118 @@
+.signin-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 1200px;
+  position: relative;
+   background: url('https://png.pngtree.com/thumb_back/fw800/background/20230718/pngtree-contemporary-and-authentic-web-login-page-designs-in-3d-image_3904123.jpg');
+   background-repeat: no-repeat;
+   background-size: cover;
+   width: 1700px;
+}
+
+.signin-card {
+  width: 1000px;
+  padding: 40px;
+  border-radius: 18px;
+  text-align: center;
+
+  transform-style: preserve-3d;
+  transition: transform 0.2s ease-out, box-shadow 0.3s ease;
+
+  box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+}
+
+.signin-card h1,
+.signin-card h2,
+.signin-form,
+.signin-footer {
+  transform: translateZ(40px);
+}
+
+.signin-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e41010;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  transform: translateZ(20px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.btn-signin {
+  padding: 12px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-signin:hover {
+  transform: translateZ(30px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+
+.signin-footer span {
+  color: #000;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+/* .ailogo{
+  width: 5%;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.ailogo:hover {
+  transform: scale(1.1);
+} */
+
+
+
+.ailogo {
+  width: 70px;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: 0.3s ease;
+}
+
+.ailogo:hover {
+  transform: scale(1.1);
+}
+
+.ailogo.listening {
+  box-shadow: 0 0 25px red;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
